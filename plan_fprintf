@@ -1,0 +1,10 @@
+printf func has a whole lot of writes on the lower level. 
+All of which have to be passed the fd as an argument.
+
+Ok so thats been sorted out but now sort out multiple declarations of the same struct or functions between ft_fprintf and ft_printf. They can't both be in Libft if they have same func names and all. So ye imma have to change all the specs + all the FlagList uses...
+I'll do it some other time fr
+
+
+spec functions become fspec
+
+rest becomes ffunction
